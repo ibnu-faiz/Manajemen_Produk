@@ -1,0 +1,263 @@
+/**
+ * File: assets/css/style.css
+ * Fungsi: Custom CSS untuk styling tambahan aplikasi
+ * 
+ * File ini berisi styling khusus yang tidak tersedia di Bootstrap
+ * untuk mempercantik tampilan aplikasi
+ */
+
+/* ============================================
+   GENERAL STYLES
+   ============================================ */
+
+/* Set minimum height untuk body agar footer selalu di bawah */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Container untuk konten utama */
+.container {
+    flex: 1;
+}
+
+/* ============================================
+   NAVBAR CUSTOMIZATION
+   ============================================ */
+
+/* Navbar brand dengan hover effect */
+.navbar-brand {
+    font-weight: 700;
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover {
+    transform: scale(1.05);
+}
+
+/* Nav link dengan smooth transition */
+.nav-link {
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 5px;
+}
+
+/* ============================================
+   CARD CUSTOMIZATION
+   ============================================ */
+
+/* Card dengan shadow dan hover effect */
+.card {
+    border: none;
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Card header dengan border radius */
+.card-header {
+    border-radius: 10px 10px 0 0 !important;
+    font-weight: 600;
+}
+
+/* ============================================
+   TABLE CUSTOMIZATION
+   ============================================ */
+
+/* Table styling untuk tampilan lebih modern */
+.table {
+    margin-bottom: 0;
+}
+
+.table thead th {
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.875rem;
+    letter-spacing: 0.5px;
+}
+
+.table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.table tbody tr:hover {
+    background-color: rgba(0, 123, 255, 0.05);
+}
+
+/* ============================================
+   BUTTON CUSTOMIZATION
+   ============================================ */
+
+/* Button dengan smooth transition */
+.btn {
+    transition: all 0.3s ease;
+    font-weight: 500;
+    border-radius: 8px;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Button icon spacing */
+.btn i {
+    margin-right: 5px;
+}
+
+/* ============================================
+   BADGE CUSTOMIZATION
+   ============================================ */
+
+/* Badge dengan border radius yang lebih smooth */
+.badge {
+    border-radius: 6px;
+    padding: 0.4em 0.8em;
+    font-weight: 500;
+}
+
+/* ============================================
+   FORM CUSTOMIZATION
+   ============================================ */
+
+/* Form control dengan focus effect */
+.form-control:focus,
+.form-select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+/* Form label dengan icon spacing */
+.form-label i {
+    margin-right: 5px;
+}
+
+/* ============================================
+   ALERT CUSTOMIZATION
+   ============================================ */
+
+/* Alert dengan border radius */
+.alert {
+    border-radius: 10px;
+    border-left: 4px solid;
+}
+
+.alert-success {
+    border-left-color: #28a745;
+}
+
+.alert-danger {
+    border-left-color: #dc3545;
+}
+
+.alert-info {
+    border-left-color: #17a2b8;
+}
+
+.alert-warning {
+    border-left-color: #ffc107;
+}
+
+/* ============================================
+   FOOTER CUSTOMIZATION
+   ============================================ */
+
+/* Footer dengan positioning yang baik */
+footer {
+    margin-top: auto;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* ============================================
+   ANIMATION
+   ============================================ */
+
+/* Fade in animation untuk halaman */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card,
+.alert {
+    animation: fadeIn 0.5s ease-out;
+}
+
+/* ============================================
+   RESPONSIVE DESIGN
+   ============================================ */
+
+/* Mobile optimization */
+@media (max-width: 768px) {
+    /* Adjust navbar brand size */
+    .navbar-brand {
+        font-size: 1rem;
+    }
+    
+    /* Stack buttons vertically on mobile */
+    .d-md-flex.justify-content-md-end {
+        flex-direction: column-reverse;
+    }
+    
+    .d-md-flex.justify-content-md-end .btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+    /* Adjust table for mobile */
+    .table-responsive {
+        font-size: 0.875rem;
+    }
+    
+    /* Reduce card padding on mobile */
+    .card-body {
+        padding: 1rem;
+    }
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+
+/* Custom spacing */
+.mt-6 {
+    margin-top: 4rem !important;
+}
+
+.mb-6 {
+    margin-bottom: 4rem !important;
+}
+
+/* Text shadow untuk heading */
+h2, h3, h4, h5 {
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+/* Smooth scroll behavior */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Loading spinner (opsional untuk future development) */
+.spinner-border-sm {
+    width: 1rem;
+    height: 1rem;
+    border-width: 0.15em;
+}
